@@ -8,20 +8,20 @@
   "packages": [
     {
       "id": "com.micasa.camarastv",
-      "title": "Tapo Cameras TV",
+      "title": "Tapo Camera",
       "iconUri": "https://raw.githubusercontent.com/Sans700-beep/tapo-webos-tv/main/app/largeIcon.png",
       "manifest": {
         "id": "com.micasa.camarastv",
-        "version": "1.2.2",
+        "version": "1.2.4",
         "type": "web",
-        "title": "Tapo Cameras TV",
+        "title": "Tapo Camera",
         "appDescription": "Your Tapo cameras on the TV (unofficial, English)",
         "iconUri": "https://raw.githubusercontent.com/Sans700-beep/tapo-webos-tv/main/app/largeIcon.png",
         "sourceUrl": "https://github.com/Sans700-beep/tapo-webos-tv",
         "rootRequired": false,
-        "ipkUrl": "com.micasa.camarastv_1.2.2_all.ipk",
+        "ipkUrl": "com.micasa.camarastv_1.2.4_all.ipk",
         "ipkHash": {
-          "sha256": "4db9b68ed0290c96bf2c64b647299b91f6f87305d0abc987f5bfec36abbc6c20"
+          "sha256": "428abd9979e4fd3b4f4d75689d055b48a53570c6c887cf4c8712f2821b91db42"
         }
       }
     }
