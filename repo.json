@@ -21,7 +21,9 @@
         "ipkUrl": "com.tapocamera.tv_1.3.2_all.ipk",
         "ipkHash": {
           "sha256": "c75a20276e8f384b4c0fe74c8a03b9ed738ff58b6e6238485a51f20ae3f21e2e"
-        }
+        },
+        "fullDescriptionUrl": "description.html",
+        "shortDescription": "View your Tapo cameras on your TV."
       }
     }
   ]
